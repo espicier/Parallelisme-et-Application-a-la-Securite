@@ -2,7 +2,7 @@
 
 ## Cadre
 
-Ce projet a été réalisé en 2024 en 1ere année de master de sécurité informatique Cryptis dans le cadre de l'UE Parallélisme et Applications encadrée par Mr Pierre-François Bonnefoi. 
+Ce projet a été réalisé en 2024 en 1ere année de master de sécurité informatique Cryptis dans le cadre de l'UE Parallélisme et Applications encadrée par Mr Pierre-François Bonnefoi (l'énoncé du projet peut être trouvé à l'adresse p-fb.net). 
 
 ## Présentation
 
